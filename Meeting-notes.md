@@ -10,6 +10,12 @@
 - Allez en détails de chaque étapes du développement du projet
 - Expectations pour le minimum viable product
 
-# 7 Février (Future)
+# 7 Février
 - Montrer le language model
+- Ajout de mots importants dans le repertoire
+- Discussion à propos de la structure de la base de données
 - Utiliser MySql pour la base de donnée
+
+# 27 Février
+- Discussion problèmes avec le Reddit scraper
+- Proposition de solution pour résoudre aux problèmes
