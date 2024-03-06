@@ -19,3 +19,13 @@
 # 27 Février
 - Discussion problèmes avec le Reddit scraper
 - Proposition de solution pour résoudre aux problèmes
+
+# 6 Mars
+- Survol de la DB
+- Intentions avec le UI, peu de détails, seulement pour montrer un produit lors de la présentation
+- Discussion au sujet des types de tests nécessaires pour le projet (5 bons/5 mauvais) 
+  - Ajout de données au DB
+  - Appel au API de Reddit
+  - Analyser le sentiment de commentaires
+  - Tests avec le UI
+- Ce que nous prévoyons faire pour notre prochaine rencontre
