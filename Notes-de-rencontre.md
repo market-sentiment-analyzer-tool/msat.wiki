@@ -29,3 +29,9 @@
   - Analyser le sentiment de commentaires
   - Tests avec le UI
 - Ce que nous prévoyons faire pour notre prochaine rencontre
+
+# 13 Mars
+- Discussion sur notre progrès
+- Survol des exigences et ajout de tests de couverture
+- Revue de la documentation
+- Croquis du UI idéal
