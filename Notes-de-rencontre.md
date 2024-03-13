@@ -32,6 +32,11 @@
 
 # 13 Mars
 - Discussion sur notre progrès
+- Ajout de "issues" sur GitHub
+  - Problème avec la clé primaire dans la DB
+  - Erreur avec l'ajout de données dans la DB
+  - Limitations avec le Reddit API
+  - Limitations au niveau de la reconnaissance de l'analyse de sentiments 
 - Survol des exigences et ajout de tests de couverture
 - Revue de la documentation
 - Croquis du UI idéal
