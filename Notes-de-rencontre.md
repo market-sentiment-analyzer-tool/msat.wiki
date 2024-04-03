@@ -40,3 +40,12 @@
 - Survol des exigences et ajout de tests de couverture
 - Revue de la documentation
 - Croquis du UI idéal
+
+# 27 Mars
+- Rencontre cancellée
+
+# 3 Avril
+- Revue de l'interface usager
+- Discussion de ce qu'on devrait ajouter
+  - Façon de filtrer par mois, trimestre, année, tout
+  - Ajout d'une autre action pour démonstration
