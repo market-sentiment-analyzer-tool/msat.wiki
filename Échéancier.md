@@ -1,3 +1,5 @@
 Nous souhaitons diviser notre projet en plusieurs parties. Premièrement, nous allons recueillir des données d’une seule source (soit Twitter ou Google News), pour s’assurer d’avoir une base. Deuxièmement, nous allons créer ou utiliser un Language Model pour noter les articles/commentaires du public. Troisièmement, nous allons nous concentrer sur un interface usager pour visualiser les données recueillies. Quatrièmement, nous souhaitons étendre les sources de données sur plusieurs autres sources/horizons, par exemple: Reddit et autres Mainstream Medias. Finalement, nous allons perfectionner le tout en plus d’ajouter d’autres outils (à venir).
 
 [Calendrier](https://docs.google.com/spreadsheets/d/13FC6cYNYygxyoMH-uYGr8dB8HJL9NrlftFYMCrf3ucI/edit?usp=sharing)
+
+## Résumé du progrès ce semestre
