@@ -13,5 +13,3 @@ Notre projet Market Sentiment Analyzer Tool sera un site Web utilisant le framew
 | Create UI                     | 15h  |        |
 
 ## Problèmes rencontrés
-
-## Plan pour le prochain semestre
