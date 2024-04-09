@@ -3,3 +3,5 @@ Nous souhaitons diviser notre projet en plusieurs parties. Premièrement, nous a
 [Calendrier](https://docs.google.com/spreadsheets/d/13FC6cYNYygxyoMH-uYGr8dB8HJL9NrlftFYMCrf3ucI/edit?usp=sharing)
 
 ## Résumé du progrès ce semestre
+
+## Plan pour le prochain semestre
