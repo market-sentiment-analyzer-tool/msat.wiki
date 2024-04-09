@@ -1,26 +1,38 @@
-# 10 Janvier
+# 10 Janvier (avec client)
 - Rencontre avec le client pour trouver un projet
 - Choisi de faire un Market Sentiment Analyzer tool
-- Start with twitter
+- Commencer avec Twitter
 
-# 24 Janvier
+# 24 Janvier (avec client)
 - Parler avec le client pour avoir une idée des exigences et des étapes du projet
 - Expliquer qu'on commence avec Reddit au lieu de Twitter car plus simple pour débuter
 - Montrer un reddit scraper
 - Allez en détails de chaque étapes du développement du projet
 - Expectations pour le minimum viable product
 
-# 7 Février
+# 7 Février (avec client)
 - Montrer le language model
 - Ajout de mots importants dans le repertoire
 - Discussion à propos de la structure de la base de données
 - Utiliser MySql pour la base de donnée
 
-# 27 Février
+# 11 Février (avec TA)
+- Montrer un aperçu de notre projet
+- Expliquer les problèmes rencontrés
+- Discussion de ce qui est demandé de nous
+- Questions pour le prof
+
+# 27 Février (avec client)
 - Discussion problèmes avec le Reddit scraper
 - Proposition de solution pour résoudre aux problèmes
 
-# 6 Mars
+# 28 Février (avec TA)
+- Revue de nos rencontres avec notre client
+- Avancement dans notre projet
+- Difficultés rencontrés depuis notre dernière rencontre
+- Ajout de plus de détails dans notre wiki
+
+# 6 Mars (avec client)
 - Survol de la DB
 - Intentions avec le UI, peu de détails, seulement pour montrer un produit lors de la présentation
 - Discussion au sujet des types de tests nécessaires pour le projet (5 bons/5 mauvais) 
@@ -30,7 +42,13 @@
   - Tests avec le UI
 - Ce que nous prévoyons faire pour notre prochaine rencontre
 
-# 13 Mars
+# 10 Mars (avec TA)
+- Ajout de plus de documentation
+- Discussion à propos de nos problèmes rencontrés
+- Questions pour la TA ou le professeur
+- Progrès de notre projet
+
+# 13 Mars (avec client)
 - Discussion sur notre progrès
 - Ajout de "issues" sur GitHub
   - Problème avec la clé primaire dans la DB
@@ -41,10 +59,10 @@
 - Revue de la documentation
 - Croquis du UI idéal
 
-# 27 Mars
+# 27 Mars (avec client)
 - Rencontre cancellée
 
-# 3 Avril
+# 3 Avril (avec client)
 - Revue de l'interface usager
 - Discussion de ce qu'on devrait ajouter
   - Façon de filtrer par mois, trimestre, année, tout
