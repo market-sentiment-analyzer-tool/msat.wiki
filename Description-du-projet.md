@@ -5,11 +5,11 @@ Notre projet Market Sentiment Analyzer Tool sera un site Web utilisant le framew
 
 | Tâche                         | Hugo | Jayden |
 |-------------------------------|------|--------|
-| Setup DB                      | 0h   |        |
-| Reddit Scraping               | 45h  |        |
-| Setup Language Model          | 65h  |        |
-| Connect Reddit data to DB     | 20h  |        |
-| Connect Language Model to DB  | 15h  |        |
-| Create UI                     | 15h  |        |
+| Setup DB                      | 0h   |  45h   |
+| Reddit Scraping               | 45h  |  0h    |
+| Setup Language Model          | 65h  |  10h   |
+| Connect Reddit data to DB     | 20h  |  35h   |
+| Connect Language Model to DB  | 15h  |  35h   |
+| Create UI                     | 15h  |  5h    |
 
 ## Problèmes rencontrés
