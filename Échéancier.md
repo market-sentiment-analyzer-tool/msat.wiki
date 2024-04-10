@@ -4,4 +4,8 @@ Nous souhaitons diviser notre projet en plusieurs parties. Premièrement, nous a
 
 ## Résumé du progrès ce semestre
 
+Nous avons atteint notre but pour ce semestre. Le projet contient toutes les sections que nous avions prévu au début (un scraping API, analyseur de sentiment, base de données et un interface usager de base). Par contre, nous pourrions faire quelques retouches sur le scraping API de Reddit qui est un peu lent. De plus, notre analyseur de sentiment n'atteindera jamais la perfection, mais nous pouvons toujours y ajouter de nouveaux mots.
+
 ## Plan pour le prochain semestre
+
+Vu que notre analyseur de sentiment ne sera jamais parfait, nous allons encore ajouté plus de mots au lexique. Ensuite, nous avons comme plan d'ajouter au moins 2 autres sources de données comme Yahoo Finance et Twitter/X pour avoir une meilleure idée du sentiment global. Finalement, nous allons rendre notre interface usager plus attrayant en plus d'ajouter plusieurs autres fonctionnalités.
