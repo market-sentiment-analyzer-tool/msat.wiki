@@ -67,3 +67,14 @@
 - Discussion de ce qu'on devrait ajouter
   - Façon de filtrer par mois, trimestre, année, tout
   - Ajout d'une autre action pour démonstration
+
+# 20 Septembre (avec client)
+- Revue des changements généraux apportés au projet
+  - Ajout d'un Makefile
+  - Ajout de GitHub Actions
+    - Unit tests (au 6 heures)
+    - Update la base de données (au 24 heures)
+- Problèmes rencontrées avec Yahoo Finance API
+- Automatisation de la base de données
+- Création d'un nouveau "scraper" pour les nouvelles
+
