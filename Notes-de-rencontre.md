@@ -77,4 +77,4 @@
 - Problèmes rencontrées avec Yahoo Finance API
 - Automatisation de la base de données
 - Création d'un nouveau "scraper" pour les nouvelles
-
+- Discussion de la nouvelle architecture
