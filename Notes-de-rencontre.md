@@ -78,3 +78,5 @@
 - Automatisation de la base de données
 - Création d'un nouveau "scraper" pour les nouvelles
 - Discussion de la nouvelle architecture
+
+# 27 Septembre (avec TA)
