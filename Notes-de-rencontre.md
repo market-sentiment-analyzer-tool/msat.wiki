@@ -80,3 +80,15 @@
 - Discussion de la nouvelle architecture
 
 # 27 Septembre (avec TA)
+- Revue des changements
+- Discussion sur la présentation d'assurance qualité à venir
+  - Ajouter plus de bugs/issues sur GitHub
+  - Ajouter des tests automatiques
+    - Selenium pour UI
+    - Unit Tests pour scraping APIs
+  - Dessiner un diagramme de déploiement
+  - Inclure un dessin de notre stratégie de tests
+- Points à améliorer
+  - Inclure les attentes du client et les résultats
+  - Ajouter des scénarios pour le troubleshooting (difficultés rencontrées et comment les résoudre)
+  - Ajouter une section sur la gestion de projet
