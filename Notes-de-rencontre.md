@@ -92,3 +92,6 @@
   - Inclure les attentes du client et les résultats
   - Ajouter des scénarios pour le troubleshooting (difficultés rencontrées et comment les résoudre)
   - Ajouter une section sur la gestion de projet
+
+# 3 Octobre (avec client)
+à venir
