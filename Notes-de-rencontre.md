@@ -94,4 +94,8 @@
   - Ajouter une section sur la gestion de projet
 
 # 3 Octobre (avec client)
-à venir
+- Revue des diagrammes
+  - Architecture
+  - Déploiement
+- Discussion sur nos changements
+- Discuter de la présentation QA
