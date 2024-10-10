@@ -99,3 +99,8 @@
   - Déploiement
 - Discussion sur nos changements
 - Discuter de la présentation QA
+
+# **À venir** (avec client)
+- Montrer notre présentation
+- Discuter du déploiement du projet
+- Élaborer sur les exigences
