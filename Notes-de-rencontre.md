@@ -100,7 +100,10 @@
 - Discussion sur nos changements
 - Discuter de la présentation QA
 
-# **À venir** (avec client)
+# 31 Octobre (avec client)
+- Reporté au 6 Novembre
+
+# 6 Novembre (avec client)
 - Montrer notre présentation
 - Discuter du déploiement du projet
 - Élaborer sur les exigences
