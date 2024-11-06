@@ -106,4 +106,18 @@
 # 6 Novembre (avec client)
 - Montrer notre présentation
 - Discuter du déploiement du projet
+  - Aucun changement au déploiement est nécessaire
 - Élaborer sur les exigences
+  - Exigences atteintes
+  - Progresser sur l'interface utilisateur
+  - Implémenter un API pour Yahoo Finance comments non automatique
+
+# 10 Novembre (avec TA)
+- Discussion du progrès
+- Revue des exigences pour la présentation finale
+
+# 14 Novembre (avec client)
+- Discussion du progrès
+
+# 28 Novembre (avec client)
+- Pratique présentation finale
