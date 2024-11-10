@@ -115,9 +115,15 @@
 # 10 Novembre (avec TA)
 - Discussion du progrès
 - Revue des exigences pour la présentation finale
+  - Survol du projet (1 min)
+  - Leçons apprises (1 min)
+  - Demo (5-7 min)
+  - Temps pour des questions (1 min) 
+- Survol de ce qui est demandé pour la soumission
 
 # 14 Novembre (avec client)
 - Discussion du progrès
+- Demo du projet
 
 # 28 Novembre (avec client)
 - Pratique présentation finale
