@@ -124,6 +124,8 @@
 # 14 Novembre (avec client)
 - Discussion du progrès
 - Demo du projet
+- Rétroaction sur l'interface usager
+  - Différentes couleurs
 
 # 28 Novembre (avec client)
 - Pratique présentation finale
