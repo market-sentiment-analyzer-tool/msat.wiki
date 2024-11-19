@@ -8,7 +8,7 @@ Nous avons atteint notre but pour ce semestre. Le projet contient toutes les sec
 
 ## Échéancier semestre d'hiver 2024
 
-
+[[https://github.com/market-sentiment-analyzer-tool/msat/blob/main/docs/calendar-part1.png|alt=calendar1]]
 
 ## Plan pour le prochain semestre
 
@@ -19,3 +19,5 @@ Vu que notre analyseur de sentiment ne sera jamais parfait, nous allons encore a
 Nous avons surpassé notre but pour ce semestre, en ajoutant 2 autres types de médias (News et Yahoo finance), puis nous avons compléter un interface utilisateur attrayant et ayant plusieurs fonctionnalités. De plus, tout le processus de scraping est entièrement automatisé (autre que pour Yahoo finance). Notre projet est aussi couvert de différents types de tests pour s'assurer de son assurance qualité.
 
 ## Échéancier semestre d'automne 2024
+
+[[https://github.com/market-sentiment-analyzer-tool/msat/blob/main/docs/calendar-part2.png|alt=calendar2]]
