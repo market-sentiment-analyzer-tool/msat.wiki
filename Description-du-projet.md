@@ -39,3 +39,39 @@ Finalement, nous avons remarqué que lorsque nous ajoutions un grand nombre de p
 | Finalize Projet               | 15h  |  15h   |
 
 ## Problèmes rencontrés
+
+### 1. Automatisation des Tests MySQL avec GitHub Actions
+
+Lors de la mise en place de notre système d'intégration continue, nous avons rencontré des difficultés significatives avec l'automatisation des tests de notre base de données MySQL dans les workflows GitHub Actions. Le principal défi résidait dans la configuration d'un environnement de test fiable et la gestion de la persistance des données pendant les tests automatisés.
+
+Pour résoudre ce problème, nous avons implémenté une solution en plusieurs étapes. Tout d'abord, nous avons créé un conteneur MySQL temporaire spécifiquement pour les tests dans le workflow GitHub Actions. Ensuite, nous avons développé des scripts d'initialisation robustes pour assurer une structure de base de données cohérente à chaque exécution. Pour sécuriser les informations sensibles, nous avons utilisé les GitHub Secrets pour stocker les variables d'environnement critiques. Enfin, nous avons mis en place un cycle de tests automatisés qui s'exécute toutes les 6 heures pour garantir l'intégrité continue de notre base de données.
+
+### 2. Défis du Scraping Yahoo Finance
+
+Un obstacle majeur auquel nous nous sommes heurtés concerne la collecte de données depuis Yahoo Finance. Le site dispose d'un système anti-bot particulièrement sophistiqué qui bloque systématiquement les tentatives de scraping automatisé. Cette protection est particulièrement stricte en raison de la nature sensible des données financières hébergées sur leur plateforme.
+
+Malgré nos nombreuses tentatives d'optimisation, ce problème est resté non résolu. Nous avons essayé diverses approches, notamment l'introduction de délais entre les requêtes et l'utilisation d'en-têtes personnalisés pour simuler un comportement utilisateur authentique. Malheureusement, ces tentatives n'ont pas permis de contourner efficacement les mécanismes de protection mis en place par Yahoo Finance.
+
+Nous avons tout de même configurer tout le pipeline pour l'ajout de données de Yahoo Finance.
+
+### 3. Évolution de l'Architecture de Déploiement
+
+Notre projet a connu une transformation significative dans sa stratégie de déploiement. Initialement, nous utilisions un simple Makefile pour gérer le déploiement, mais cette approche est rapidement devenue insuffisante face à la complexité croissante de notre application.
+
+Pour résoudre ce problème, nous avons effectué une migration complète vers une architecture Docker, en divisant notre application en trois conteneurs distincts. Le premier conteneur héberge l'interface utilisateur développée en React.js, le deuxième gère notre API, et le troisième contient la base de données MySQL. Nous avons également mis en place un système d'orchestration avec docker-compose pour faciliter la gestion de ces conteneurs. Cette nouvelle architecture a considérablement amélioré la reproductibilité et la maintenabilité de notre projet.
+
+## Leçons Apprises
+
+Cette expérience nous a permis de tirer plusieurs enseignements précieux :
+
+1. La planification de l'architecture de déploiement doit être considérée dès les premières étapes du projet. Une architecture bien pensée au départ peut éviter de nombreuses complications futures.
+
+2. L'utilisation d'APIs officielles est préférable au scraping web, particulièrement pour les sites financiers qui disposent de protections sophistiquées. Il est crucial d'évaluer la faisabilité technique des fonctionnalités clés avant de s'engager dans leur développement.
+
+3. L'automatisation des tests est un investissement qui porte ses fruits sur le long terme. Nos tests avec Locust pour l'API et Selenium pour l'interface utilisateur nous ont permis de détecter rapidement les régressions et d'améliorer la qualité globale du code.
+
+4. La conteneurisation avec Docker, bien qu'initialement plus complexe à mettre en place, offre des avantages considérables en termes de cohérence d'environnement et de facilité de déploiement.
+
+5. Une documentation claire et maintenue à jour est essentielle pour la collaboration en équipe et la maintenance à long terme du projet. Nous avons appris à documenter non seulement le code, mais aussi les processus de déploiement et les décisions architecturales.
+
+Ces apprentissages nous ont permis d'améliorer significativement notre processus de développement et la qualité générale de notre application d'analyse de sentiment pour les actions boursières.
