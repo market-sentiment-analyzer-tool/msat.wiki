@@ -2,6 +2,10 @@
 
 Le but de ce projet est de servir comme outil pour des personnes voulant faire des investissements dans certaines actions spécifiques ou dans les marchés en général. Cet outil a pour but de saisir le sentiment du public visant différentes sections des marchés boursiers. Le sentiment sera noté selon une échelle allant de négatif (Bearish) à positif (Bullish). Dans le cadre de ce cours, nous visons à atteindre ces objectifs et possiblement davantage. Sans se tirer trop de l’avant, nous souhaitons ajouter plusieurs autres fonctionnalités et outils utilisés par des investisseurs.
 
+## Changements au Projet Proposal
+
+Lors du développement du projet, nous avons fait quelques modifications en lien avec notre Projet Proposal initial. Ces changements ont été discuté avec notre client lors de nos rencontres bi-mensuelles. Nous avons opté pour une base de données MySQL au lien de PostgreSQL, ce changement était fortement recommandé par notre client. Ensuite, nous avons complètement changé l'ordre des scraping APIs. Comme le scraping de Twitter demandait un abonnement très couteux, nous avons opté de scrape Reddit en premier. Par après, lors de la deuxième partie de notre projet, nous avons implémenté les scraping APIs pour des articles de nouvelles en finance et pour Yahoo Finance.
+
 ## Exigences
 
 | **Exigence**                        | **Accomplie** | **Notes** |
