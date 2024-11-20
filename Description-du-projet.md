@@ -131,11 +131,11 @@ Cette expérience nous a permis de tirer plusieurs enseignements précieux :
 
 Ces apprentissages nous ont permis d'améliorer significativement notre processus de développement et la qualité générale de notre application d'analyse de sentiment pour les actions boursières.
 
-## Plans de transfert
+# Plans de transfert
 
 Nous avons ajouté notre client comme un propriétaire de notre organisation sur GitHub. Il sera alors capable de maintenir l'application ou d'ajouter d'autres étudiants pour travailler sur cette application dans le futur. Nous resterons en contact s'il rencontre certaines difficultés.
 
-## Réalisations finales
+# Réalisations finales
 
 1. Notre application analyse le sentiment des investisseurs en temps réel à partir de 3 sources majeures (Reddit, Yahoo Finance, actualités) pour les 5 plus grandes entreprises technologiques.
 
