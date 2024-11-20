@@ -24,6 +24,7 @@ Le but de ce projet est de servir comme outil pour des personnes voulant faire d
 | Create | 15h |  5h |
 | Create | 15h |  5h |
 | Create | 15h |  5h |
+| Create | 15h |  5h |
 
 
 # Hiver 2024
