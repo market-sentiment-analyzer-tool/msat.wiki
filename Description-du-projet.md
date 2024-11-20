@@ -1,3 +1,7 @@
+## Architecture
+
+Pour toutes documentation sur l'architecture ou sur la conception de l'application, veuillez vous dirigez sur la [page principale](https://github.com/market-sentiment-analyzer-tool/msat?tab=readme-ov-file#market-sentiment-analyzer-tool) de notre GitHub.
+
 ## But du projet
 
 Le but de ce projet est de servir comme outil pour des personnes voulant faire des investissements dans certaines actions spécifiques ou dans les marchés en général. Cet outil a pour but de saisir le sentiment du public visant différentes sections des marchés boursiers. Le sentiment sera noté selon une échelle allant de négatif (Bearish) à positif (Bullish). Dans le cadre de ce cours, nous visons à atteindre ces objectifs et possiblement davantage. Sans se tirer trop de l’avant, nous souhaitons ajouter plusieurs autres fonctionnalités et outils utilisés par des investisseurs.
@@ -128,3 +132,7 @@ Cette expérience nous a permis de tirer plusieurs enseignements précieux :
 5. Une documentation claire et maintenue à jour est essentielle pour la collaboration en équipe et la maintenance à long terme du projet. Nous avons appris à documenter non seulement le code, mais aussi les processus de déploiement et les décisions architecturales.
 
 Ces apprentissages nous ont permis d'améliorer significativement notre processus de développement et la qualité générale de notre application d'analyse de sentiment pour les actions boursières.
+
+## Plans de transfert
+
+Nous avons ajouté notre client comme un propriétaire de notre organisation sur GitHub. Il sera alors capable de maintenir l'application ou d'ajouter d'autres étudiants pour travailler sur cette application dans le futur. Nous resterons en contact s'il rencontre certaines difficultés.
