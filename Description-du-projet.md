@@ -18,13 +18,33 @@ Le but de ce projet est de servir comme outil pour des personnes voulant faire d
 | Le système de pondération doit permettre une distribution de 0 à 100% avec une précision de 1% | Oui | Interface utilisateur |
 | Les tables de données doivent afficher au minimum les 5 entrées les plus récentes par source | Oui | Interface utilisateur |
 | L'interface doit être compatible avec 4 navigateurs majeurs (Chrome, Firefox, Safari, Edge) | Non | Interface utilisateur |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
-| Create | 15h |  5h |
+| Le temps de chargement initial de l'application ne doit pas dépasser 3 secondes | Oui | Interface utilisateur |
+| Le système doit permettre l'analyse personnalisée de textes d'au moins 1000 caractères | Oui | Interface utilisateur |
+| La recherche par symbole boursier doit s'effectuer en moins de 1 seconde | Oui | Interface utilisateur |
+| L'API doit supporter au minimum 1000 requêtes simultanées | Non | Performance |
+| Le temps de réponse moyen de l'API ne doit pas dépasser 200ms | Oui | Performance |
+| La base de données doit pouvoir traiter 100 requêtes par seconde | Oui | Performance |
+| Le système doit maintenir un taux de disponibilité de 99.9% | Non | Performance |
+| La couverture de tests doit être supérieure à 80% | Oui | Tests et qualité |
+| Les tests automatisés doivent s'exécuter toutes les 6 heures | Oui | Tests et qualité |
+| Les tests de charge doivent simuler au moins 1000 utilisateurs simultanés | Oui | Tests et qualité |
+| Le système doit maintenir ses performances avec 10,000 requêtes par heure | Non | Tests et qualité |
+| La documentation de l'API doit couvrir 100% des endpoints | Oui | Tests et qualité |
+| L'application doit fournir des messages d'erreur pour au moins 100% des cas d'erreur | Oui | Tests et qualité |
+| Le système doit notifier les administrateurs en moins de 5 minutes pour les erreurs critiques | Oui | Tests et qualité |
+| Le temps de requête moyen ne doit pas dépasser 100ms | Oui | Base de données |
+| Le taux de perte de données doit être inférieur à 0.1% | Oui | Base de données |
+| Les sauvegardes doivent être effectuées toutes les 24 heures | Oui | Base de données |
+| Le temps de déploiement complet ne doit pas excéder 10 minutes | Oui | Déploiement |
+| Le système doit se rétablir automatiquement en moins de 5 minutes en cas de panne | Non | Déploiement  |
+| La mise à jour du système ne doit pas causer plus de 5 minutes d'interruption | Non | Déploiement  |
+| Les trois conteneurs Docker doivent démarrer en moins de 30 secondes | Oui | Déploiement  |
+| L'ajout d'une nouvelle source de données ne doit pas nécessiter plus de 8 heures de développement | Oui | Extensibilité |
+| L'architecture doit supporter l'ajout de 10 nouvelles actions sans modification majeure | Oui | Extensibilité |
+| Le système doit pouvoir intégrer de nouvelles fonctionnalités avec moins de 20 lignes de configuration | Non | Extensibilité |
+| Le taux d'erreur du système doit être inférieur à 1% | Oui | Fiabilité |
+| Le système doit maintenir une précision d'analyse de sentiment supérieure à 85% | Oui | Fiabilité |
+| La synchronisation des données entre les conteneurs doit être garantie à 100% | Oui | Fiabilité |
 
 
 # Hiver 2024
