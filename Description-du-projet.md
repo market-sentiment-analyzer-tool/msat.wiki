@@ -1,6 +1,6 @@
 ## Architecture
 
-Pour toutes documentation sur l'architecture ou sur la conception de l'application, veuillez vous dirigez sur la [page principale](https://github.com/market-sentiment-analyzer-tool/msat?tab=readme-ov-file#market-sentiment-analyzer-tool) de notre GitHub.
+Pour toutes documentation sur l'architecture, sur la conception ou sur le déploiement de l'application, veuillez vous dirigez sur la [page principale](https://github.com/market-sentiment-analyzer-tool/msat?tab=readme-ov-file#market-sentiment-analyzer-tool) de notre GitHub.
 
 ## But du projet
 
