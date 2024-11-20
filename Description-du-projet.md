@@ -2,6 +2,30 @@
 
 Le but de ce projet est de servir comme outil pour des personnes voulant faire des investissements dans certaines actions spécifiques ou dans les marchés en général. Cet outil a pour but de saisir le sentiment du public visant différentes sections des marchés boursiers. Le sentiment sera noté selon une échelle allant de négatif (Bearish) à positif (Bullish). Dans le cadre de ce cours, nous visons à atteindre ces objectifs et possiblement davantage. Sans se tirer trop de l’avant, nous souhaitons ajouter plusieurs autres fonctionnalités et outils utilisés par des investisseurs.
 
+## Exigences
+
+| **Exigence**                        | **Accomplie** | **Notes** |
+|---------------------------------|-----------|--------|
+| L'application doit scraper des données d'au moins 3 sources différentes (Reddit, Yahoo Finance et sites d'actualités) | Oui | Collecte de données |
+| Le système doit collecter au minimum 50 points de données par jour pour chaque action suivie             | Oui | Collecte de données |
+| L'application doit mettre à jour les données quotidiennement | Oui | Collecte de données |
+| Le système doit conserver l'historique des données | Oui | Collecte des données |
+| L'analyseur de sentiment doit traiter 100% des données collectées | Oui | Analyseur de sentiment |
+| Le score de sentiment doit être normalisé sur une échelle de -1 à 1 avec une précision d'au moins 0.01 | Oui | Analyseur de sentiment |
+| L'application doit calculer le sentiment global en moins de 0.5 seconde | Oui | Analyseur de sentiment |
+| Le système doit supporter l'analyse d'au moins 5 actions technologiques majeures (AAPL, AMZN, GOOG, MSFT, NVDA) | Oui | Analyseur de sentiment |
+| L'interface doit afficher les résultats de recherche en moins de 1 seconde | Oui | Interface utilisateur |
+| Le système de pondération doit permettre une distribution de 0 à 100% avec une précision de 1% | Oui | Interface utilisateur |
+| Les tables de données doivent afficher au minimum les 5 entrées les plus récentes par source | Oui | Interface utilisateur |
+| L'interface doit être compatible avec 4 navigateurs majeurs (Chrome, Firefox, Safari, Edge) | Non | Interface utilisateur |
+| Create | 15h |  5h |
+| Create | 15h |  5h |
+| Create | 15h |  5h |
+| Create | 15h |  5h |
+| Create | 15h |  5h |
+| Create | 15h |  5h |
+
+
 # Hiver 2024
 ## Description du projet
 
